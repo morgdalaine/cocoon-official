@@ -1,0 +1,7 @@
+title: Cocoon
+description: A Discord bot for character sheets, dice rolls and play-by-post, for any game.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /banner.png
