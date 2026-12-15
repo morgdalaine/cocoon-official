@@ -1,0 +1,20 @@
+name: Bug
+description: Something in Cocoon doesn't work the way it should
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What did you do?
+      description: The command you ran, with what you typed into it.
+      placeholder: /roll 1d20 + @{skills.athletics}
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Copy Cocoon's reply, or attach a screenshot.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What did you expect?
