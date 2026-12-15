@@ -3,11 +3,14 @@
 
 @import "jekyll-theme-primer";
 
+// Cocoon's moth colors. Gold is too faint on white, so light mode links use the purple.
+.markdown-body a { color: #2b2140; text-decoration: underline; } // purple is near the text color, so underline
+.markdown-body h1, .markdown-body h2 { border-bottom-color: #c98a4b; }
+
 // Follow the viewer's system setting, with GitHub's own dark colors.
 @media (prefers-color-scheme: dark) {
   body { background: #0d1117; color: #e6edf3; }
-  .markdown-body a { color: #4493f8; }
-  .markdown-body h1, .markdown-body h2 { border-bottom-color: #30363d; }
+  .markdown-body a { color: #e8b86a; }
   .markdown-body code, .markdown-body pre, .markdown-body .highlight { background: #161b22; color: #e6edf3; }
   .markdown-body table th, .markdown-body table td { border-color: #30363d; }
   .markdown-body table tr { background: #0d1117; border-top-color: #30363d; }
