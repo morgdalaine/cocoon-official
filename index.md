@@ -50,6 +50,7 @@ Here `hp`, `skills.athletics` and `gear.2` (`lantern`) are all paths. List items
 | --- | --- |
 | `/value set path: value:` | Set a value on your active character, like `skills.athletics` to `2`. |
 | `/value get path:` | Show a value, or a whole group or list. |
+| `/value add path: amount:` | Add to a number, like `-5` to `hp`. A negative amount subtracts. |
 | `/sheet export [character:]` | Get a character's sheet as YAML. |
 | `/sheet import [file:]` | Import a sheet from a `.yaml` file, or paste it into the box that opens. |
 
@@ -80,6 +81,7 @@ Play-by-post and `/value` work only in servers, since they use the character act
 
 ## More
 
+- [Changelog](CHANGELOG)
 - [Terms of Service](terms)
 - [Privacy Policy](privacy)
 
