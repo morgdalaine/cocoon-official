@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: 14 December 2026*
+*Last updated: 17 December 2026*
 
 This policy explains what the Cocoon Discord bot ("Cocoon", "we") stores about you, why, and how to delete it.
 
@@ -17,7 +17,7 @@ Cocoon does not read ordinary chat messages, and it does not collect your userna
 
 ## Why
 
-Only to run the bot: to show and roll from your sheets, to post as your characters, and to let you edit your own posts. Your data is not sold, shared for advertising, or used for anything else.
+Only to run the bot: to show and roll from your sheets, to post as your characters, and to let you edit your own posts. Your data is not sold, shared for advertising, or used for anything else. It is not and will never be sent to an AI service or never used to train one.
 
 ## Where it is kept
 
